@@ -9,3 +9,5 @@ idea+Springboot项目打成jar包运行步骤
 java -jar -Dfile.encoding=utf-8 jar包路径
 pause
 6.双击启动
+7.若要指定jar运行日志另存为其他地方
+java -jar jar包名 >指定目录下文件（若改文件不存在，则自行创建）
